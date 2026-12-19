@@ -35,7 +35,7 @@ import discord
 from discord.ext import commands
 
 # ----------------------------------------------------------------- settings
-TOKEN = os.getenv("DISCORD_TOKEN", "MTU4Mzg1NTc4NjI5ODE4MzczMg.GLh5XE.aOLV20KWsE-WnHZVBKTztNIIf_d-kZCQYtHxEs")
+TOKEN = os.getenv("DISCORD_TOKEN", "PUT_YOUR_BOT_TOKEN_HERE")
 DB_PATH = "owo_clone.db"
 COIN = "🪙"
 START_CASH = 500
